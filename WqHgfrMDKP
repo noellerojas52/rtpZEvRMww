@@ -1,0 +1,15 @@
+import random
+
+choices = ['apple', 'banana', 'grape', 'kiwi', 'orange']
+random_fruit = random.choice(choices)
+
+if random_fruit == 'apple':
+    print("You picked an apple!")
+elif random_fruit == 'banana':
+    print("You picked a banana!")
+elif random_fruit == 'grape':
+    print("You picked a grape!")
+elif random_fruit == 'kiwi':
+    print("You picked a kiwi!")
+else:
+    print("You picked an orange!")
